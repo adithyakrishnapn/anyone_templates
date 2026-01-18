@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Booking | Serenity Lodge</title>
+    <meta name="description" content="Book your stay or get in touch with us. We are here to help.">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            color: var(--color-secondary);
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            border-color: var(--color-secondary);
+            outline: none;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header -->
+    <header style="background: var(--color-secondary);">
+        <div class="container">
+            <nav>
+                <div class="logo" style="color: #fff;">Serenity Lodge</div>
+                <ul class="nav-links">
+                    <li><a href="index.html" style="color: #fff;">Home</a></li>
+                    <li><a href="rooms.html" style="color: #fff;">Rooms</a></li>
+                    <li><a href="amenities.html" style="color: #fff;">Amenities</a></li>
+                    <li><a href="gallery.html" style="color: #fff;">Gallery</a></li>
+                    <li><a href="location.html" style="color: #fff;">Location</a></li>
+                    <li><a href="contact.html" class="btn">Book Now</a></li>
+                </ul>
+                <div class="hamburger">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="section-padding text-center" style="padding-top: 150px; background: var(--color-light-gray);">
+        <h1>Contact & Booking</h1>
+        <p style="color: #666; width: 50px; height: 2px; background: var(--color-accent); margin: 20px auto;"></p>
+        <p>Ready to reserve your stay? Have a question?</p>
+    </section>
+
+    <!-- Contact Form & Info -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="fade-in-section" style="display: flex; flex-wrap: wrap; gap: 60px;">
+
+                <!-- Form -->
+                <div style="flex: 2; min-width: 300px;">
+                    <form action="#" method="POST">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div class="form-group">
+                                <label for="checkin">Check-in Date</label>
+                                <input type="date" id="checkin" name="checkin">
+                            </div>
+                            <div class="form-group">
+                                <label for="checkout">Check-out Date</label>
+                                <input type="date" id="checkout" name="checkout">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="room">Room Type</label>
+                            <select id="room" name="room">
+                                <option value="standard">Standard Room ($120)</option>
+                                <option value="deluxe">Deluxe Room ($180)</option>
+                                <option value="suite">Luxury Suite ($250)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Special Requests / Message</label>
+                            <textarea id="message" name="message" rows="5"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Inquiry</button>
+                    </form>
+                </div>
+
+                <!-- Info -->
+                <div
+                    style="flex: 1; min-width: 250px; background: #fafafa; padding: 30px; border-radius: 4px; height: fit-content;">
+                    <h3 style="margin-bottom: 20px;">Contact Info</h3>
+                    <p style="margin-bottom: 20px; color: #666;">Available 24/7 for your convenience.</p>
+
+                    <div style="margin-bottom: 20px;">
+                        <strong>Phone:</strong><br>
+                        <a href="tel:+15551234567" style="color: #666;">+1 (555) 123-4567</a>
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <strong>Email:</strong><br>
+                        <a href="mailto:stay@serenitylodge.com" style="color: #666;">stay@serenitylodge.com</a>
+                    </div>
+
+                    <div>
+                        <strong>Address:</strong><br>
+                        <span style="color: #666;">123 Tranquil Lane,<br>Harmony City, USA</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="logo" style="color: #fff; margin-bottom: 20px;">Serenity Lodge</div>
+            <p>&copy; 2026 Serenity Lodge. <br>123 Tranquil Lane, Harmony City, USA</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Serene Medical Clinic</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <meta name="description" content="Book an appointment or get in touch with us. We are here to help.">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <header>
+        <div class="container flex justify-between items-center">
+            <a href="/" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="text-primary">
+                    <path d="M12 6v12" />
+                    <path d="M6 12h12" />
+                </svg>
+                Serene Clinic
+            </a>
+            <nav class="hidden-mobile">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/services.html">Services</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/doctors.html">Doctors</a></li>
+                    <li><a href="/contact.html" class="text-primary">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="/contact.html" class="btn btn-primary hidden-mobile">Book Appointment</a>
+            <button class="block-mobile btn btn-outline">Menu</button>
+        </div>
+    </header>
+
+    <main>
+        <section style="padding: 4rem 0; background-color: var(--color-bg-alt);">
+            <div class="container text-center">
+                <h1 class="fade-in" style="font-size: var(--text-3xl); margin-bottom: 1rem;">Book an Appointment</h1>
+                <p class="fade-in delay-100" style="color: var(--color-text-muted); max-width: 600px; margin: 0 auto;">
+                    We look forward to seeing you.</p>
+            </div>
+        </section>
+
+        <section style="padding: 4rem 0;">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem;">
+
+                    <!-- Contact Info -->
+                    <div class="fade-in">
+                        <h2 style="font-size: var(--text-xl); margin-bottom: 1.5rem; color: var(--color-primary);">
+                            Contact Information</h2>
+                        <div style="margin-bottom: 2rem;">
+                            <h3 style="font-size: var(--text-lg); margin-bottom: 0.5rem;">Address</h3>
+                            <p style="color: var(--color-text-muted);">
+                                123 Wellness Way<br>
+                                Suite 100<br>
+                                Springfield, IL 62704
+                            </p>
+                        </div>
+                        <div style="margin-bottom: 2rem;">
+                            <h3 style="font-size: var(--text-lg); margin-bottom: 0.5rem;">Phone & Email</h3>
+                            <p style="color: var(--color-text-muted);">
+                                (555) 123-4567<br>
+                                appointments@sereneclinic.com
+                            </p>
+                        </div>
+                        <div>
+                            <h3 style="font-size: var(--text-lg); margin-bottom: 0.5rem;">Hours</h3>
+                            <p style="color: var(--color-text-muted);">
+                                Mon - Fri: 8:00 AM - 6:00 PM<br>
+                                Sat: 9:00 AM - 1:00 PM<br>
+                                Sun: Closed
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Booking Form -->
+                    <div class="card fade-in delay-100">
+                        <form action="#"
+                            onsubmit="event.preventDefault(); alert('Appointment request sent! We will contact you shortly.');">
+                            <div style="margin-bottom: 1.5rem;">
+                                <label for="name"
+                                    style="display: block; margin-bottom: 0.5rem; font-weight: 700; color: var(--color-text-dark);">Full
+                                    Name</label>
+                                <input type="text" id="name" required
+                                    style="width: 100%; padding: 0.85rem; border: 1px solid #d1d5db; border-radius: var(--radius-md); font-family: inherit; background-color: #f9fafb;">
+                            </div>
+
+                            <div style="margin-bottom: 1.5rem;">
+                                <label for="email"
+                                    style="display: block; margin-bottom: 0.5rem; font-weight: 700; color: var(--color-text-dark);">Email
+                                    Address</label>
+                                <input type="email" id="email" required
+                                    style="width: 100%; padding: 0.85rem; border: 1px solid #d1d5db; border-radius: var(--radius-md); font-family: inherit; background-color: #f9fafb;">
+                            </div>
+
+                            <div style="margin-bottom: 1.5rem;">
+                                <label for="phone"
+                                    style="display: block; margin-bottom: 0.5rem; font-weight: 700; color: var(--color-text-dark);">Phone
+                                    Number</label>
+                                <input type="tel" id="phone" required
+                                    style="width: 100%; padding: 0.85rem; border: 1px solid #d1d5db; border-radius: var(--radius-md); font-family: inherit; background-color: #f9fafb;">
+                            </div>
+
+                            <div style="margin-bottom: 1.5rem;">
+                                <label for="reason"
+                                    style="display: block; margin-bottom: 0.5rem; font-weight: 700; color: var(--color-text-dark);">Reason
+                                    for
+                                    Visit</label>
+                                <select id="reason"
+                                    style="width: 100%; padding: 0.85rem; border: 1px solid #d1d5db; border-radius: var(--radius-md); font-family: inherit; background-color: #f9fafb;">
+                                    <option>General Checkup</option>
+                                    <option>Consultation</option>
+                                    <option>Diagnostics</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+
+                            <div style="margin-bottom: 2rem;">
+                                <label for="message"
+                                    style="display: block; margin-bottom: 0.5rem; font-weight: 700; color: var(--color-text-dark);">Additional
+                                    Notes</label>
+                                <textarea id="message" rows="3"
+                                    style="width: 100%; padding: 0.85rem; border: 1px solid #d1d5db; border-radius: var(--radius-md); font-family: inherit; background-color: #f9fafb;"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Request
+                                Appointment</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <p style="color: var(--color-text-muted);">© 2026 Serene Medical Clinic. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

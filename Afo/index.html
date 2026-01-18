@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premier Services | Expert Local Repair & Installation</title>
+    <meta name="description" content="Fast, reliable, and trusted local experts for all your plumbing, HVAC, and electrical needs. Call us today for same-day service.">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Icons (Phosphor Icons for clean look) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Premier<span>Services</span>.</a>
+            
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#why-us" class="nav-link">Why Us</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="tel:+1234567890" class="btn btn-primary mobile-only">Call Now</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:+15551234567" class="btn btn-primary desk-only">
+                    <i class="ph-fill ph-phone"></i> (555) 123-4567
+                </a>
+                <button id="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content fade-up">
+                <h1>Reliable Service,<br> When You Need It Most.</h1>
+                <p>Expert Plumbing, HVAC, & Electrical services available 24/7. Trusted by thousands of local homeowners.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Book Service Now</a>
+                    <a href="#services" class="btn btn-secondary">View Services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section services">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2>Our Expert Services</h2>
+                    <p>We handle everything from emergency repairs to full system installations.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card fade-up">
+                        <div class="icon-box">
+                            <i class="ph-fill ph-drop"></i>
+                        </div>
+                        <h3>Plumbing</h3>
+                        <p>Leak detection, pipe repairs, drain cleaning, and water heater installation.</p>
+                        <a href="#" class="learn-more">Learn more <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="service-card fade-up">
+                        <div class="icon-box">
+                            <i class="ph-fill ph-thermometer"></i>
+                        </div>
+                        <h3>Heating & Cooling</h3>
+                        <p>AC repair, furnace maintenance, and energy-efficient system upgrades.</p>
+                        <a href="#" class="learn-more">Learn more <i class="ph ph-arrow-right"></i></a>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card fade-up">
+                        <div class="icon-box">
+                            <i class="ph-fill ph-lightning"></i>
+                        </div>
+                        <h3>Electrical</h3>
+                        <p>Wiring, panel upgrades, lighting installation, and safety inspections.</p>
+                        <a href="#" class="learn-more">Learn more <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section id="why-us" class="section why-us">
+            <div class="container">
+                <div class="why-us-grid">
+                    <div class="why-us-content fade-up">
+                        <h2>Why Homeowners Trust Us</h2>
+                        <ul class="features-list">
+                            <li>
+                                <i class="ph-fill ph-check-circle"></i>
+                                <div>
+                                    <h4>Fast Response Times</h4>
+                                    <p>We prioritize emergencies and offer same-day service slots.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="ph-fill ph-shield-check"></i>
+                                <div>
+                                    <h4>Licensed & Insured</h4>
+                                    <p>Our team is fully certified for your peace of mind.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="ph-fill ph-wallet"></i>
+                                <div>
+                                    <h4>Upfront Pricing</h4>
+                                    <p>No hidden fees. You'll know the cost before we start.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="why-us-image fade-up">
+                        <!-- Placeholder for a trust-building image -->
+                        <div class="img-placeholder">
+                            <i class="ph-fill ph-users-three"></i>
+                            <span>Team Photo / Van</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats / CTA Banner -->
+        <section class="cta-banner">
+            <div class="container fade-up">
+                <h2>Need Emergency Help?</h2>
+                <p>We are available 24 hours a day, 7 days a week.</p>
+                <a href="tel:+15551234567" class="btn btn-white">Call (555) 123-4567</a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2>Get a Free Quote</h2>
+                    <p>Fill out the form below and we'll get back to you shortly.</p>
+                </div>
+                
+                <div class="contact-wrapper fade-up">
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! We will call you back soon.');">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="(555) 123-4567" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service">
+                                <option>Plumbing</option>
+                                <option>HVAC</option>
+                                <option>Electrical</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" placeholder="Describe your issue..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo-white">Premier<span>Services</span>.</a>
+                <p>Your trusted local partner for home repair and maintenance services.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#why-us">Why Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><i class="ph-fill ph-map-pin"></i> 123 Service Dr, City, ST</li>
+                    <li><i class="ph-fill ph-phone"></i> (555) 123-4567</li>
+                    <li><i class="ph-fill ph-envelope"></i> help@premierservices.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Premier Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

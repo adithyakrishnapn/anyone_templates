@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Serenity Lodge</title>
+    <meta name="description" content="Explore the beauty of Serenity Lodge through our photo gallery.">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 4px;
+            cursor: pointer;
+            height: 300px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header -->
+    <header style="background: var(--color-secondary);">
+        <div class="container">
+            <nav>
+                <div class="logo" style="color: #fff;">Serenity Lodge</div>
+                <ul class="nav-links">
+                    <li><a href="index.html" style="color: #fff;">Home</a></li>
+                    <li><a href="rooms.html" style="color: #fff;">Rooms</a></li>
+                    <li><a href="amenities.html" style="color: #fff;">Amenities</a></li>
+                    <li><a href="gallery.html" style="color: #fff;">Gallery</a></li>
+                    <li><a href="location.html" style="color: #fff;">Location</a></li>
+                    <li><a href="contact.html" class="btn">Book Now</a></li>
+                </ul>
+                <div class="hamburger">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="section-padding text-center" style="padding-top: 150px; background: var(--color-light-gray);">
+        <h1>Photo Gallery</h1>
+        <p style="color: #666; width: 50px; height: 2px; background: var(--color-accent); margin: 20px auto;"></p>
+        <p>A glimpse into our world.</p>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="gallery-grid fade-in-section">
+                <!-- Use existing images -->
+                <div class="gallery-item">
+                    <img src="assets/images/hero.png" alt="Hotel Exterior">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/room-standard.png" alt="Standard Room">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/amenity-pool.png" alt="Pool Area">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/room-deluxe.png" alt="Deluxe Room">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/amenity-dining.png" alt="Restaurant">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/room-suite.png" alt="Luxury Suite">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/amenity-gym.png" alt="Fitness Center">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="logo" style="color: #fff; margin-bottom: 20px;">Serenity Lodge</div>
+            <p>&copy; 2026 Serenity Lodge. <br>123 Tranquil Lane, Harmony City, USA</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

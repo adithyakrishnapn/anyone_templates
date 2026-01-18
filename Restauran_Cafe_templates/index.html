@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière | Modern Dining Experience</title>
+    <meta name="description" content="Experience modern dining with a touch of elegance at Lumière.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <span class="logo-text">Lumière</span>
+            <div class="loading-line"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Lumière</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reservations">Reservations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cta-btn-container">
+                <a href="#reservations" class="btn btn-primary">Book a Table</a>
+            </div>
+            <div class="hamburger">
+                <i data-feather="menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <h2 class="hero-subtitle reveal-text">Taste the Elegance</h2>
+            <h1 class="hero-title reveal-text">A Culinary Journey <br> of Flavors</h1>
+            <p class="hero-desc reveal-text">Experience the finest modern cuisine in an atmosphere designed for memories.</p>
+            <div class="hero-btns reveal-text">
+                <a href="#menu" class="btn btn-outline">View Menu</a>
+                <a href="#reservations" class="btn btn-primary">Book Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu Preview Section -->
+    <section id="menu" class="section menu">
+        <div class="container">
+            <div class="section-header center">
+                <h3 class="sub-heading">Discover</h3>
+                <h2 class="heading">Our Signature Menu</h2>
+                <div class="separator"></div>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Menu items will be populated/static here -->
+                <div class="menu-category">
+                    <h3>Starters</h3>
+                    <div class="menu-item fade-up">
+                        <div class="item-header">
+                            <span class="item-name">Truffle Arancini</span>
+                            <span class="item-line"></span>
+                            <span class="item-price">$14</span>
+                        </div>
+                        <p class="item-desc">Crispy risotto balls with black truffle and mozzarella.</p>
+                    </div>
+                    <div class="menu-item fade-up">
+                        <div class="item-header">
+                            <span class="item-name">Wagyu Beef Carpaccio</span>
+                            <span class="item-line"></span>
+                            <span class="item-price">$22</span>
+                        </div>
+                        <p class="item-desc">Thinly sliced wagyu, parmesan, truffle oil, arugula.</p>
+                    </div>
+                    <div class="menu-item fade-up">
+                        <div class="item-header">
+                            <span class="item-name">Burrata & Heirloom</span>
+                            <span class="item-line"></span>
+                            <span class="item-price">$18</span>
+                        </div>
+                        <p class="item-desc">Fresh burrata, heirloom tomatoes, basil pesto, balsamic.</p>
+                    </div>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Mains</h3>
+                    <div class="menu-item fade-up">
+                        <div class="item-header">
+                            <span class="item-name">Pan-Seared Scallops</span>
+                            <span class="item-line"></span>
+                            <span class="item-price">$34</span>
+                        </div>
+                        <p class="item-desc">Cauliflower purée, crispy pancetta, lemon butter.</p>
+                    </div>
+                    <div class="menu-item fade-up">
+                        <div class="item-header">
+                            <span class="item-name">Herb-Crusted Lamb Rack</span>
+                            <span class="item-line"></span>
+                            <span class="item-price">$42</span>
+                        </div>
+                        <p class="item-desc">Served with fondant potatoes and red wine reduction.</p>
+                    </div>
+                    <div class="menu-item fade-up">
+                        <div class="item-header">
+                            <span class="item-name">Wild Mushroom Risotto</span>
+                            <span class="item-line"></span>
+                            <span class="item-price">$28</span>
+                        </div>
+                        <p class="item-desc">Arborio rice, porcini mushrooms, parmesan crisp.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="center-btn">
+                <a href="#" class="btn btn-dark">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container about-container">
+            <div class="about-image fade-right">
+                <!-- Placeholder for Image -->
+                <div class="img-placeholder"></div>
+            </div>
+            <div class="about-text fade-left">
+                <h3 class="sub-heading">Our Story</h3>
+                <h2 class="heading">Crafting Memories Since 2015</h2>
+                <p>Located in the heart of the city, Lumière is more than just a restaurant; it is a celebration of culinary art. Our chefs source only the finest local ingredients to create dishes that are as visually stunning as they are delicious.</p>
+                <p>We believe in the power of food to bring people together. Whether it's a romantic dinner or a family gathering, our warm ambience and impeccable service ensure an unforgettable experience.</p>
+                <a href="#reservations" class="btn btn-primary">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <div class="section-header center">
+                <h3 class="sub-heading">Ambience</h3>
+                <h2 class="heading">The Gallery</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item item1 fade-up"></div>
+                <div class="gallery-item item2 fade-up"></div>
+                <div class="gallery-item item3 fade-up"></div>
+                <div class="gallery-item item4 fade-up"></div>
+                <div class="gallery-item item5 fade-up"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section id="reservations" class="section reservations">
+        <div class="reservations-bg"></div>
+        <div class="container reservation-box fade-up">
+            <div class="section-header center">
+                <h3 class="sub-heading">Book A Table</h3>
+                <h2 class="heading">Reservations</h2>
+            </div>
+            <form class="reservation-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="" disabled selected>Time</option>
+                        <option value="17:00">5:00 PM</option>
+                        <option value="18:00">6:00 PM</option>
+                        <option value="19:00">7:00 PM</option>
+                        <option value="20:00">8:00 PM</option>
+                        <option value="21:00">9:00 PM</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="" disabled selected>Guests</option>
+                        <option value="1">1 Person</option>
+                        <option value="2">2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4 People</option>
+                        <option value="5+">5+ People</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Reserve Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info fade-right">
+                    <h2 class="heading">Get in Touch</h2>
+                    <p>We look forward to welcoming you.</p>
+                    
+                    <div class="info-item">
+                        <i data-feather="map-pin"></i>
+                        <span>123 Culinary Avenue, New York, NY 10012</span>
+                    </div>
+                    <div class="info-item">
+                        <i data-feather="phone"></i>
+                        <span>(212) 555-0199</span>
+                    </div>
+                    <div class="info-item">
+                        <i data-feather="mail"></i>
+                        <span>reservations@lumiere.com</span>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#"><i data-feather="instagram"></i></a>
+                        <a href="#"><i data-feather="facebook"></i></a>
+                        <a href="#"><i data-feather="twitter"></i></a>
+                    </div>
+                </div>
+                <div class="contact-map fade-left">
+                    <!-- Simple map placeholder or iframe if allowed, using a div for now -->
+                    <div class="map-placeholder">Map View</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Lumière</h3>
+                    <p>Modern dining experiences for the soul.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Opening Hours</h3>
+                    <p>Mon - Sun: 5pm - 11pm</p>
+                    <p>Happy Hour: 5pm - 7pm</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email">
+                        <button type="submit">→</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lumière Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

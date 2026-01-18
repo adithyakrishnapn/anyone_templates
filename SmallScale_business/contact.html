@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Lumina Home Services</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            font-size: 0.9rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid #e2e8f0;
+            border-radius: var(--radius-sm);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            background: #f8fafc;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: white;
+            box-shadow: 0 0 0 2px rgba(15, 23, 42, 0.1);
+        }
+
+        textarea.form-control {
+            min-height: 180px;
+            resize: vertical;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-bar"></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Lumina<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="testimonials.html">Reviews</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="contact.html" class="btn btn-accent">Get a Quote</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero"
+        style="min-height: 50vh; background-image: url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80');">
+        <div class="hero-overlay"></div>
+        <div class="container text-center reveal">
+            <h1>Contact Us</h1>
+            <p style="margin: 0 auto; max-width: 600px;">We are here to assist you. Reach out for consultations, quotes,
+                or service inquiries.</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="section-padding">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 5rem;">
+
+                <!-- Info Side -->
+                <div class="reveal">
+                    <h4 class="text-accent"
+                        style="text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; font-weight: 700; margin-bottom: 1rem;">
+                        Get In Touch</h4>
+                    <h2 class="text-primary" style="margin-bottom: 2rem;">How Can We Help You?</h2>
+                    <p style="color: var(--text-main); margin-bottom: 3rem; font-size: 1.1rem; line-height: 1.8;">We
+                        understand every home is unique. Whether you need a simple query resolved or a comprehensive
+                        maintenance plan, our team is ready to provide personalized assistance.</p>
+
+                    <div style="display: flex; flex-direction: column; gap: 2.5rem;">
+                        <a href="#" style="display: flex; align-items: flex-start; text-decoration: none;">
+                            <i class="fas fa-map-marker-alt"
+                                style="font-size: 1.5rem; color: var(--accent); margin-right: 1.5rem; margin-top: 5px;"></i>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem; color: var(--text-dark);">Visit Our Office</h4>
+                                <p style="color: var(--text-light);">123 Main Street, Suite 200<br>Cityville, ST 12345
+                                </p>
+                            </div>
+                        </a>
+
+                        <a href="#" style="display: flex; align-items: flex-start; text-decoration: none;">
+                            <i class="fas fa-phone"
+                                style="font-size: 1.5rem; color: var(--accent); margin-right: 1.5rem; margin-top: 5px;"></i>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem; color: var(--text-dark);">Call Us</h4>
+                                <p style="color: var(--text-light);">(555) 123-4567</p>
+                            </div>
+                        </a>
+
+                        <a href="#" style="display: flex; align-items: flex-start; text-decoration: none;">
+                            <i class="fas fa-envelope"
+                                style="font-size: 1.5rem; color: var(--accent); margin-right: 1.5rem; margin-top: 5px;"></i>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem; color: var(--text-dark);">Email Us</h4>
+                                <p style="color: var(--text-light);">hello@luminahome.com</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Form Side -->
+                <div class="reveal"
+                    style="background: var(--bg-light); padding: 3rem; border-top: 3px solid var(--primary);">
+                    <h3 style="margin-bottom: 2rem;">Send a Message</h3>
+                    <form onsubmit="event.preventDefault(); alert('Thank you! We will be in touch shortly.');">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service" class="form-label">Service Interested In</label>
+                            <select id="service" class="form-control">
+                                <option>General Inquiry</option>
+                                <option>Deep Cleaning Service</option>
+                                <option>Recurring Maintenance</option>
+                                <option>Move-In/Move-Out</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" class="form-control" placeholder="Tell us more about your needs..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-accent" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem; margin-bottom: 3rem;">
+                <div>
+                    <div class="logo" style="color: white; margin-bottom: 1rem;">Lumina<span>.</span></div>
+                    <p style="font-size: 0.9rem;">Professional home services dedicated to quality and integrity. Serving
+                        the greater metro area since 2020.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1.5rem;">Quick Links</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 0.8rem;">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1.5rem;">Contact Us</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 0.8rem;">
+                        <li>123 Main Street, Suite 200</li>
+                        <li>Cityville, ST 12345</li>
+                        <li><span style="color: var(--accent);">P:</span> (555) 123-4567</li>
+                        <li><span style="color: var(--accent);">E:</span> hello@luminahome.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; text-align: center; font-size: 0.85rem;">
+                &copy; 2026 Lumina Home Services. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
